@@ -15,6 +15,7 @@ const init = async () => {
     host: process.env.SERVER_HOST,
     port: process.env.SERVER_PORT,
     routes: {
+      cors: true,
       files: {
         relativeTo: process.env.STORE_PATH,
       },
