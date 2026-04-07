@@ -1,0 +1,21 @@
+{
+  "name": "emos_temporary",
+  "type": "commonjs",
+  "scripts": {
+    "dev": "ts-node-dev --respawn --watch src --transpile-only src/main",
+    "build": "tsc",
+    "prod": "node dist/main"
+  },
+  "dependencies": {
+    "@hapi/hapi": "^21.4.8",
+    "@hapi/inert": "^7.1.0",
+    "dayjs": "^1.11.20",
+    "dotenv": "^17.4.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.12.2",
+    "ts-node": "^10.9.2",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.9.3"
+  }
+}
